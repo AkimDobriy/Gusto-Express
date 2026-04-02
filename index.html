@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gusto Express | Доставка еды</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">Gusto<span>Express</span></div>
+
+            <nav class="nav">
+                <a href="#home" class="nav__link" data-key="nav_home">Главная</a>
+                <a href="#menu" class="nav__link" data-key="nav_menu">Меню</a>
+                <a href="#contacts" class="nav__link" data-key="nav_contacts">Контакты</a>
+            </nav>
+
+            <div class="header__right">
+                <div class="lang-select">
+                    <div class="lang-current" onclick="toggleLang()">
+                        <img src="https://flagcdn.com/w20/ru.png" id="cur-flag">
+                        <span id="cur-lang">Русский</span>
+                    </div>
+                    <ul class="lang-list" id="langList">
+                        <li onclick="changeLang('ru')"><img src="https://flagcdn.com/w20/ru.png"> Русский</li>
+                        <li onclick="changeLang('uz')"><img src="https://flagcdn.com/w20/uz.png"> O'zbekcha</li>
+                        <li onclick="changeLang('en')"><img src="https://flagcdn.com/w20/gb.png"> English</li>
+                    </ul>
+                </div>
+
+                <div class="cart-box">
+                    <i class="fas fa-shopping-basket"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1 data-key="hero_title">Вкусная еда с доставкой до двери</h1>
+            <p data-key="hero_subtitle">Закажите прямо сейчас и получите скидку 10%</p>
+        </div>
+    </section>
+
+    <section id="menu" class="menu container">
+        <h2 class="section-title" data-key="nav_menu">Меню</h2>
+        <div class="grid" id="foodGrid">
+            </div>
+    </section>
+
+    <footer id="contacts" class="footer">
+        <div class="container footer__container">
+            <div class="footer__info">
+                <h3 data-key="nav_contacts">Контакты</h3>
+                <p><i class="fas fa-phone"></i> +998 (90) 123-45-67</p>
+                <p><i class="fas fa-map-marker-alt"></i> Ташкент, ул. Амира Темура, 15</p>
+            </div>
+            <div class="footer__social">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
